@@ -5,7 +5,7 @@ message: >-
   has not been checked by a human or peer reviewed.
 title: "Multiplicative complexity of explicit single-output Boolean functions"
 type: software
-version: "0.1.0"
+version: "0.1.1"
 date-released: "2026-12-15"
 authors:
   - alias: napthats
