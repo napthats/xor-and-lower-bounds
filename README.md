@@ -2,6 +2,8 @@
 
 **Research note · 15 December 2026.** Eight statements have been checked in Lean 4, including the general circuit lower bound. The explicit construction uses an external theorem. The mathematics, the Lean sources and the text were produced almost entirely by an AI model, and no human has checked the proofs ([details](#how-ai-was-used)). The work has not undergone peer review. Priority remains open.
 
+Archived on Zenodo: [doi:10.5281/zenodo.25230847](https://doi.org/10.5281/zenodo.25230847) (all versions). Cite a specific version, such as [v0.1.1](https://doi.org/10.5281/zenodo.25230848), when referring to a particular statement.
+
 We count binary AND gates in Boolean circuits with free XOR, constants and negation. The circuits have unrestricted depth and fan-out, and may reuse nonlinear intermediate values. The main claim concerns one output bit.
 
 **Main result.** For one polynomial-time computable family and every sufficiently large $n$,

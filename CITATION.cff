@@ -7,6 +7,14 @@ title: "Multiplicative complexity of explicit single-output Boolean functions"
 type: software
 version: "0.1.1"
 date-released: "2026-12-15"
+doi: "10.5281/zenodo.25230847"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25230847"
+    description: "Concept DOI, resolving to the latest version on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25230848"
+    description: "DOI of version 0.1.1"
 authors:
   - alias: napthats
 license:
