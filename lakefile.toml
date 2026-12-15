@@ -1,0 +1,6 @@
+name = "xor-and-lower-bounds"
+version = "0.1.0"
+defaultTargets = ["LowerBounds"]
+
+[[lean_lib]]
+name = "LowerBounds"

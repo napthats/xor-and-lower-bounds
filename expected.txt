@@ -1,0 +1,6 @@
+6 inputs: table 075f800020884c00, 3906 hyperplane-direction pairs
+6 inputs: degree 4, property H at d=5, cut bound 4, circuit cost 4
+29 inputs: modulus OK, 128 subfamilies, rank witnesses [6, 8, 8, 9, 10, 11, 12, 13]
+29 inputs: 192 representative choices, 5568 cyclic windows
+29 inputs: d=14 gives cut bound 30
+Finite checks passed. The general implications are proved in the notes.

@@ -1,0 +1,8 @@
+'XorAnd.cutLowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XorAnd.translationLowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XorAnd.factorFourThirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XorAnd.familyLowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XorAnd.Example.sixHasH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XorAnd.Example.sixExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XorAnd.Blocks.rankWitnesses' depends on axioms: [propext, Quot.sound]
+'XorAnd.Blocks.windows' depends on axioms: [propext, Quot.sound]

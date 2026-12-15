@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  If you refer to this research note, please cite it as below and identify the
+  version or commit. The note was produced almost entirely by an AI model and
+  has not been checked by a human or peer reviewed.
+title: "Multiplicative complexity of explicit single-output Boolean functions"
+type: software
+version: "0.1.0"
+date-released: "2026-12-15"
+authors:
+  - alias: napthats
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/napthats/xor-and-lower-bounds"
+url: "https://github.com/napthats/xor-and-lower-bounds"
+abstract: >-
+  A research note with Lean 4 proofs. If a Boolean function on n bits has a
+  nonconstant derivative in every internal direction on every affine subspace
+  of dimension at least d, then every circuit with free XOR and negation needs
+  at least n - d + ceil(n/2) AND gates. Combined with an external construction
+  of directional affine dispersers, this gives a polynomial-time computable
+  family with multiplicative complexity at least 3n/2 - O(log n). The note also
+  gives a six-bit function of multiplicative complexity exactly four and a
+  degree-five function on 29 bits that needs at least 30 AND gates.
+keywords:
+  - multiplicative complexity
+  - circuit lower bounds
+  - directional affine dispersers
+  - Lean 4
